@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://shahvivek2211.github.io/sitemap.xml
