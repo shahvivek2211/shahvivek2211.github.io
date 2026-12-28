@@ -1,4 +1,8 @@
 (() => {
+ // October 2014 is the career start month; display completed years, not months.
+ const today = new Date();
+ const experienceYears = Math.max(0, today.getFullYear() - 2014 - (today.getMonth() < 9 ? 1 : 0));
+ document.querySelectorAll('[data-experience-years]').forEach(el => { el.textContent = String(experienceYears); });
  const menu=document.querySelector('.menu-toggle'), nav=document.querySelector('#navigation');
  function closeMenu(){nav.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.setAttribute('aria-label','Open navigation')}
  menu.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));menu.setAttribute('aria-label',open?'Close navigation':'Open navigation')});
